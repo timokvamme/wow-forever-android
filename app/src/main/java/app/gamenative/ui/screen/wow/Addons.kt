@@ -72,6 +72,10 @@ object Addons {
             "buffreminder", "Buff Reminder", "Icon when Battle Shout or Lightning Shield is missing", null, true,
             bundled = BundledAddons.BUFF_REMINDER,
         ),
+        CatalogAddon(
+            "totembar", "Totem Bar", "Keeps the Totem Bar on screen with the Gamepad UI", null, true,
+            bundled = BundledAddons.TOTEM_BAR,
+        ),
         CatalogAddon("auctioneer-forever", "Auctioneer (Forever)", "Auction house scanning and posting", "auctioneer-forever", true),
         CatalogAddon(CONSOLEPORT_ID, "ConsolePort", "Controller UI", null, false),
         CatalogAddon("controllerforever", "ControllerForever", "Controller extras", "controllerforever", false),

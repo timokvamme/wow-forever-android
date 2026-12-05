@@ -17,6 +17,7 @@ object BundledAddons {
     const val BUFF_REMINDER = "BuffReminder"
     const val COMPACT_MINIMAP = "CompactMinimap"
     const val RESTED_XP = "RestedXP"
+    const val TOTEM_BAR = "TotemBar"
 
     private val ADDONS = listOf(
         Addon(HIDE_BUFF_POPUP, "Hide Buff Popup", "Hides the gamepad buff popup (BuffFrameTooltip)"),
@@ -25,6 +26,7 @@ object BundledAddons {
         Addon(COMPACT_MINIMAP, "Compact Minimap", "Lets the minimap and zone bar go right into a screen corner"),
         Addon(RESTED_XP, "Rested XP", "A small movable label with your stored rested XP in percent"),
         Addon(BUFF_REMINDER, "Buff Reminder", "Shows an icon above your character when Battle Shout or Lightning Shield is missing"),
+        Addon(TOTEM_BAR, "Totem Bar", "Keeps Blizzard's Totem Bar (Call of the Elements) on screen with the Gamepad UI"),
     )
 
     /** Files of the bundled addon [folder], keyed by file name, for a client of [interfaceNumber]. */
